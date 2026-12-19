@@ -21,11 +21,11 @@ Building things with **Java**, **Rust**, **C++** and the web.
 
 ## > whoami
 
-I'm French — a developer who enjoys building software, experimenting with systems, and turning ambitious ideas into working projects.
+I'm French a developer who enjoys building software, experimenting with systems, and turning ambitious ideas into working projects.
 
-- ⚙️ Interested in **Java**, **Rust**, **C++**, and browser-based runtimes.
-- 🎮 Working around Minecraft, game technology, and developer tools.
-- 🌬️ Helping build **[Updraft Network](https://github.com/theupdraftdevs)**.
+- Interested in **Java**, **Rust**, **C++**, and browser-based runtimes.
+- Working around Minecraft, game technology, and developer tools.
+- Helping build **[Updraft Network](https://github.com/theupdraftdevs)**.
 
 ## > things_i_build
 
