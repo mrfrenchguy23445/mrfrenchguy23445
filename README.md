@@ -59,7 +59,11 @@ I'm French — a developer who enjoys building software, experimenting with syst
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mrfrenchguy23445/mrfrenchguy23445/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph snake" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrfrenchguy23445/mrfrenchguy23445/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrfrenchguy23445/mrfrenchguy23445/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/mrfrenchguy23445/mrfrenchguy23445/output/github-contribution-grid-snake.svg" alt="Animated contribution graph snake" />
+</picture>
 
 <sub>A little snake, a lot of commits. Updated automatically every 12 hours.</sub>
 
