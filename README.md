@@ -65,12 +65,4 @@ I'm French a developer who enjoys building software, experimenting with systems,
   <img src="https://raw.githubusercontent.com/mrfrenchguy23445/mrfrenchguy23445/output/github-contribution-grid-snake.svg" alt="Animated contribution graph snake" />
 </picture>
 
-<sub>A little snake, a lot of commits. Updated automatically every 12 hours.</sub>
-
-</div>
-
----
-
-<div align="center">
-  <sub>Made with curiosity and way too many ideas. · <a href="https://github.com/mrfrenchguy23445">GitHub</a></sub>
 </div>
