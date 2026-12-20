@@ -4,7 +4,7 @@
 
 ### Developer · Builder · Minecraft tinkerer
 
-Building things with **Java**, **Rust**, **C++** and the web.
+i make shit which does shit
 
 <p>
   <a href="https://github.com/mrfrenchguy23445">
